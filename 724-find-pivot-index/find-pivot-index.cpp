@@ -9,12 +9,10 @@ public:
         for (int i =0;i<n; i++){
             sum+=nums[i];
         }
-        
-        
         for (int i = 0 ; i<n ; i++){
               
               if (i==0){
-            right = sum - left - nums[i]; 
+            right = sum  - nums[i]; 
             if(left == right){
                 return i;}}
 
